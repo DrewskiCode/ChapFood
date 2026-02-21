@@ -1,0 +1,179 @@
+2026-02-20 22:34:19,220 - INFO - ============================================================
+2026-02-20 22:34:19,220 - INFO - Chapman Free Food Finder - Session Started
+2026-02-20 22:34:19,220 - INFO - Command line args: ['food.py']
+2026-02-20 22:34:19,220 - INFO - ============================================================
+2026-02-20 22:34:19,220 - INFO - Mode: Live, Selenium: False
+2026-02-20 22:34:19,220 - INFO - Initializing ChapmanFoodFinder
+2026-02-20 22:34:19,220 - INFO - Selenium mode: False
+2026-02-20 22:34:19,220 - DEBUG - HTTP session headers configured
+2026-02-20 22:34:19,220 - INFO - Starting Chapman Free Food Finder
+2026-02-20 22:34:19,221 - INFO - Log file: food_finder_20260220_223419.log
+2026-02-20 22:34:19,221 - INFO - Phase 1: Scraping RSS feeds from 25Live
+2026-02-20 22:34:19,221 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/chapman-event-calendar.rss
+2026-02-20 22:34:19,439 - WARNING - RSS feed returned status 404: https://25livepub.collegenet.com/calendars/chapman-event-calendar.rss
+2026-02-20 22:34:19,440 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/engineering-event-calendar.rss
+2026-02-20 22:34:19,587 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/engineering-event-calendar.rss
+2026-02-20 22:34:19,587 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/engineering-event-calendar.rss
+2026-02-20 22:34:19,591 - INFO - Found 9 items in RSS feed: https://25livepub.collegenet.com/calendars/engineering-event-calendar.rss
+2026-02-20 22:34:19,592 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/schmid-event-calendar.rss
+2026-02-20 22:34:20,848 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/schmid-event-calendar.rss
+2026-02-20 22:34:20,848 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/schmid-event-calendar.rss
+2026-02-20 22:34:20,856 - INFO - Found 75 items in RSS feed: https://25livepub.collegenet.com/calendars/schmid-event-calendar.rss
+2026-02-20 22:34:20,858 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/argyros-event-calendar.rss
+2026-02-20 22:34:20,957 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/argyros-event-calendar.rss
+2026-02-20 22:34:20,957 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/argyros-event-calendar.rss
+2026-02-20 22:34:20,958 - INFO - Found 3 items in RSS feed: https://25livepub.collegenet.com/calendars/argyros-event-calendar.rss
+2026-02-20 22:34:20,958 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/dodge-event-calendar.rss
+2026-02-20 22:34:21,328 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/dodge-event-calendar.rss
+2026-02-20 22:34:21,329 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/dodge-event-calendar.rss
+2026-02-20 22:34:21,329 - INFO - Found 1 items in RSS feed: https://25livepub.collegenet.com/calendars/dodge-event-calendar.rss
+2026-02-20 22:34:21,329 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/copa-event-calendar.rss
+2026-02-20 22:34:21,528 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/copa-event-calendar.rss
+2026-02-20 22:34:21,529 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/copa-event-calendar.rss
+2026-02-20 22:34:21,542 - INFO - Found 53 items in RSS feed: https://25livepub.collegenet.com/calendars/copa-event-calendar.rss
+2026-02-20 22:34:21,546 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/crean-event-calendar.rss
+2026-02-20 22:34:22,001 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/crean-event-calendar.rss
+2026-02-20 22:34:22,001 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/crean-event-calendar.rss
+2026-02-20 22:34:22,011 - INFO - Found 4 items in RSS feed: https://25livepub.collegenet.com/calendars/crean-event-calendar.rss
+2026-02-20 22:34:22,011 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/wilkinson-event-calendar.rss
+2026-02-20 22:34:22,168 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/wilkinson-event-calendar.rss
+2026-02-20 22:34:22,169 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/wilkinson-event-calendar.rss
+2026-02-20 22:34:22,172 - INFO - Found 12 items in RSS feed: https://25livepub.collegenet.com/calendars/wilkinson-event-calendar.rss
+2026-02-20 22:34:22,172 - DEBUG - Found food keyword: 'reception'
+2026-02-20 22:34:22,173 - INFO - 🍕 Found free food event: Language and Culture: An Italian Perspective
+2026-02-20 22:34:22,173 - DEBUG -   Date: Saturday, February 21, 2026, Time: 10am-, Location: Musco Center for the Arts Main Stage
+2026-02-20 22:34:22,173 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/attallah-event-calendar.rss
+2026-02-20 22:34:22,329 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/attallah-event-calendar.rss
+2026-02-20 22:34:22,329 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/attallah-event-calendar.rss
+2026-02-20 22:34:22,330 - INFO - Found 2 items in RSS feed: https://25livepub.collegenet.com/calendars/attallah-event-calendar.rss
+2026-02-20 22:34:22,330 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/law-event-calendar.rss
+2026-02-20 22:34:22,598 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/law-event-calendar.rss
+2026-02-20 22:34:22,598 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/law-event-calendar.rss
+2026-02-20 22:34:22,599 - INFO - Found 0 items in RSS feed: https://25livepub.collegenet.com/calendars/law-event-calendar.rss
+2026-02-20 22:34:22,599 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/pharmacy-event-calendar.rss
+2026-02-20 22:34:22,864 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/pharmacy-event-calendar.rss
+2026-02-20 22:34:22,864 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/pharmacy-event-calendar.rss
+2026-02-20 22:34:22,865 - INFO - Found 0 items in RSS feed: https://25livepub.collegenet.com/calendars/pharmacy-event-calendar.rss
+2026-02-20 22:34:22,865 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/fish-interfaith-event-calendar.rss
+2026-02-20 22:34:22,948 - WARNING - RSS feed returned status 404: https://25livepub.collegenet.com/calendars/fish-interfaith-event-calendar.rss
+2026-02-20 22:34:22,948 - INFO - Fetching RSS feed: https://25livepub.collegenet.com/calendars/student-events.rss
+2026-02-20 22:34:23,348 - INFO - Successfully fetched RSS feed: https://25livepub.collegenet.com/calendars/student-events.rss
+2026-02-20 22:34:23,348 - DEBUG - Parsing RSS feed from: https://25livepub.collegenet.com/calendars/student-events.rss
+2026-02-20 22:34:23,348 - INFO - Found 0 items in RSS feed: https://25livepub.collegenet.com/calendars/student-events.rss
+2026-02-20 22:34:23,348 - INFO - After RSS scraping: 1 events found
+2026-02-20 22:34:23,348 - INFO - Phase 2: Scraping individual event pages
+2026-02-20 22:34:23,348 - DEBUG - Fetching page: https://events.chapman.edu/index.php
+2026-02-20 22:34:23,557 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:23,562 - DEBUG - Fetching page: https://events.chapman.edu/
+2026-02-20 22:34:23,629 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:23,633 - DEBUG - Fetching page: https://events.chapman.edu/fowler/index.php
+2026-02-20 22:34:23,708 - DEBUG - Page fetched successfully, status: 200, length: 19708
+2026-02-20 22:34:23,715 - DEBUG - Fetching page: https://events.chapman.edu/schmid/index.php
+2026-02-20 22:34:23,779 - DEBUG - Page fetched successfully, status: 200, length: 19708
+2026-02-20 22:34:23,782 - DEBUG - Fetching page: https://events.chapman.edu/argyros/index.php
+2026-02-20 22:34:23,920 - DEBUG - Page fetched successfully, status: 200, length: 19698
+2026-02-20 22:34:23,925 - DEBUG - Fetching page: https://events.chapman.edu/dodge/index.php
+2026-02-20 22:34:24,023 - DEBUG - Page fetched successfully, status: 200, length: 19703
+2026-02-20 22:34:24,028 - DEBUG - Fetching page: https://events.chapman.edu/copa/index.php
+2026-02-20 22:34:24,098 - DEBUG - Page fetched successfully, status: 200, length: 19687
+2026-02-20 22:34:24,104 - DEBUG - Fetching page: https://events.chapman.edu/crean/index.php
+2026-02-20 22:34:24,195 - DEBUG - Page fetched successfully, status: 200, length: 19717
+2026-02-20 22:34:24,198 - DEBUG - Fetching page: https://events.chapman.edu/wilkinson/index.php
+2026-02-20 22:34:24,256 - DEBUG - Page fetched successfully, status: 200, length: 19780
+2026-02-20 22:34:24,259 - DEBUG - Fetching page: https://events.chapman.edu/attallah/index.php
+2026-02-20 22:34:24,397 - DEBUG - Page fetched successfully, status: 200, length: 19742
+2026-02-20 22:34:24,403 - DEBUG - Fetching page: https://events.chapman.edu/law/index.php
+2026-02-20 22:34:24,456 - DEBUG - Page fetched successfully, status: 200, length: 19659
+2026-02-20 22:34:24,464 - DEBUG - Fetching page: https://events.chapman.edu/pharmacy/index.php
+2026-02-20 22:34:24,533 - DEBUG - Page fetched successfully, status: 200, length: 19677
+2026-02-20 22:34:24,543 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-02-20
+2026-02-20 22:34:24,610 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:24,619 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-02-21
+2026-02-20 22:34:24,704 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:24,716 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-02-22
+2026-02-20 22:34:24,781 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:24,791 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-02-23
+2026-02-20 22:34:24,922 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:24,931 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-02-24
+2026-02-20 22:34:24,999 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,002 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-02-25
+2026-02-20 22:34:25,050 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,053 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-02-26
+2026-02-20 22:34:25,100 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,103 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-02-27
+2026-02-20 22:34:25,161 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,164 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-02-28
+2026-02-20 22:34:25,217 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,220 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-03-01
+2026-02-20 22:34:25,290 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,295 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-03-02
+2026-02-20 22:34:25,445 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,448 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-03-03
+2026-02-20 22:34:25,501 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,504 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-03-04
+2026-02-20 22:34:25,551 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,555 - DEBUG - Fetching page: https://events.chapman.edu/index.php?date=2026-03-05
+2026-02-20 22:34:25,620 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,625 - INFO - Found 17 event links to check
+2026-02-20 22:34:25,625 - DEBUG - Checking event link 1/17: https://events.chapman.edu/index.php
+2026-02-20 22:34:25,625 - DEBUG - Fetching page: https://events.chapman.edu/index.php
+2026-02-20 22:34:25,673 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,679 - DEBUG - Checking event link 2/17: https://events.chapman.edu/crean/index.php
+2026-02-20 22:34:25,679 - DEBUG - Fetching page: https://events.chapman.edu/crean/index.php
+2026-02-20 22:34:25,733 - DEBUG - Page fetched successfully, status: 200, length: 19717
+2026-02-20 22:34:25,738 - DEBUG - Checking event link 3/17: https://events.chapman.edu/law/index.php
+2026-02-20 22:34:25,738 - DEBUG - Fetching page: https://events.chapman.edu/law/index.php
+2026-02-20 22:34:25,801 - DEBUG - Page fetched successfully, status: 200, length: 19659
+2026-02-20 22:34:25,807 - DEBUG - Checking event link 4/17: https://events.chapman.edu/
+2026-02-20 22:34:25,807 - DEBUG - Fetching page: https://events.chapman.edu/
+2026-02-20 22:34:25,864 - DEBUG - Page fetched successfully, status: 200, length: 19604
+2026-02-20 22:34:25,870 - DEBUG - Checking event link 5/17: https://events.chapman.edu/fowler/index.php
+2026-02-20 22:34:25,870 - DEBUG - Fetching page: https://events.chapman.edu/fowler/index.php
+2026-02-20 22:34:25,970 - DEBUG - Page fetched successfully, status: 200, length: 19708
+2026-02-20 22:34:25,977 - DEBUG - Checking event link 6/17: https://events.chapman.edu/submit-events.php
+2026-02-20 22:34:25,977 - DEBUG - Fetching page: https://events.chapman.edu/submit-events.php
+2026-02-20 22:34:26,024 - DEBUG - Page fetched successfully, status: 200, length: 23534
+2026-02-20 22:34:26,034 - DEBUG - Checking event link 7/17: https://events.chapman.edu/copa/index.php
+2026-02-20 22:34:26,034 - DEBUG - Fetching page: https://events.chapman.edu/copa/index.php
+2026-02-20 22:34:26,086 - DEBUG - Page fetched successfully, status: 200, length: 19687
+2026-02-20 22:34:26,093 - DEBUG - Checking event link 8/17: https://events.chapman.edu/musco/index.php
+2026-02-20 22:34:26,093 - DEBUG - Fetching page: https://events.chapman.edu/musco/index.php
+2026-02-20 22:34:26,149 - DEBUG - Page fetched successfully, status: 200, length: 19726
+2026-02-20 22:34:26,154 - DEBUG - Checking event link 9/17: https://events.chapman.edu/schmid/index.php
+2026-02-20 22:34:26,154 - DEBUG - Fetching page: https://events.chapman.edu/schmid/index.php
+2026-02-20 22:34:26,223 - DEBUG - Page fetched successfully, status: 200, length: 19708
+2026-02-20 22:34:26,227 - DEBUG - Checking event link 10/17: https://events.chapman.edu/attallah/index.php
+2026-02-20 22:34:26,227 - DEBUG - Fetching page: https://events.chapman.edu/attallah/index.php
+2026-02-20 22:34:26,343 - DEBUG - Page fetched successfully, status: 200, length: 19742
+2026-02-20 22:34:26,351 - DEBUG - Checking event link 11/17: https://events.chapman.edu/argyros/index.php
+2026-02-20 22:34:26,351 - DEBUG - Fetching page: https://events.chapman.edu/argyros/index.php
+2026-02-20 22:34:26,494 - DEBUG - Page fetched successfully, status: 200, length: 19698
+2026-02-20 22:34:26,499 - DEBUG - Checking event link 12/17: https://events.chapman.edu/fish/index.php
+2026-02-20 22:34:26,499 - DEBUG - Fetching page: https://events.chapman.edu/fish/index.php
+2026-02-20 22:34:26,605 - DEBUG - Page fetched successfully, status: 200, length: 19706
+2026-02-20 22:34:26,609 - DEBUG - Checking event link 13/17: https://events.chapman.edu/communication/index.php
+2026-02-20 22:34:26,609 - DEBUG - Fetching page: https://events.chapman.edu/communication/index.php
+2026-02-20 22:34:26,671 - DEBUG - Page fetched successfully, status: 200, length: 19699
+2026-02-20 22:34:26,680 - DEBUG - Checking event link 14/17: https://events.chapman.edu/pharmacy/index.php
+2026-02-20 22:34:26,680 - DEBUG - Fetching page: https://events.chapman.edu/pharmacy/index.php
+2026-02-20 22:34:26,760 - DEBUG - Page fetched successfully, status: 200, length: 19677
+2026-02-20 22:34:26,766 - DEBUG - Checking event link 15/17: https://events.chapman.edu/students/index.php
+2026-02-20 22:34:26,766 - DEBUG - Fetching page: https://events.chapman.edu/students/index.php
+2026-02-20 22:34:26,827 - DEBUG - Page fetched successfully, status: 200, length: 19676
+2026-02-20 22:34:26,830 - DEBUG - Checking event link 16/17: https://events.chapman.edu/wilkinson/index.php
+2026-02-20 22:34:26,830 - DEBUG - Fetching page: https://events.chapman.edu/wilkinson/index.php
+2026-02-20 22:34:26,918 - DEBUG - Page fetched successfully, status: 200, length: 19780
+2026-02-20 22:34:26,921 - DEBUG - Checking event link 17/17: https://events.chapman.edu/dodge/index.php
+2026-02-20 22:34:26,921 - DEBUG - Fetching page: https://events.chapman.edu/dodge/index.php
+2026-02-20 22:34:27,018 - DEBUG - Page fetched successfully, status: 200, length: 19703
+2026-02-20 22:34:27,023 - INFO - Removing duplicates from 1 events
+2026-02-20 22:34:27,023 - INFO - Final count: 1 unique free food events
+2026-02-20 22:34:27,023 - INFO - Displaying 1 events to user
+2026-02-20 22:34:27,023 - INFO - Saving 1 events to free_food_events.json
+2026-02-20 22:34:27,024 - INFO - Successfully saved to free_food_events.json
+2026-02-20 22:34:27,024 - INFO - Saving 1 events to free_food_events.csv
+2026-02-20 22:34:27,024 - INFO - Successfully saved to free_food_events.csv
+2026-02-20 22:34:27,024 - INFO - ============================================================
+2026-02-20 22:34:27,024 - INFO - Session completed. Found 1 events.
+2026-02-20 22:34:27,024 - INFO - Log saved to: food_finder_20260220_223419.log
+2026-02-20 22:34:27,024 - INFO - ============================================================
